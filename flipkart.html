@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flipkart</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="flipkart.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+    <div class="top max-md:!static">
+        <div class="header max-md:!mx-4 max-md:!px-0 max-md:flex-col max-md:gap-4">
+            <div class="left max-md:w-full max-md:justify-between">
+                <div class="logo"><i>Flipkart</i></div>
+                <div class="Travel max-md:hidden">
+                    <button>Travel</button>
+                </div>
+            </div>
+            <div class="right">
+                <p class="location">&#x1F4CD;<b>Location not set </b><a href="#">Select delivery location
+                        &RightArrow;</a></p>
+            </div>
+        </div>
+        <div class="nav-bar max-md:!mx-4 max-md:!px-0 max-md:flex-col max-md:gap-4 max-md:items-start">
+            <div class="search-bar max-md:w-full">
+                <input type="text" placeholder="&#x1F50D;Search for products, brands and more">
+            </div>
+            <div class="user-actions max-md:w-full max-md:flex max-md:justify-around text-center">
+                <button id="login">Login</button>
+                <div class="login-drop top-[100%] z-[1001] text-left">
+                    <a href="#">My profile</a>
+                    <a href="#">Flipkart Plus Zone</a>
+                    <a href="#">Orders</a>
+                    <a href="#">Wishlist</a>
+                    <a href="#">Rewards</a>
+                    <a href="#">Become a seller</a>
+                    <a href="#">Gift Cards</a>
+                    <a href="#">Notification preference</a>
+                    <a href="#">24*7 customer care</a>
+                    <a href="#">Download app</a>
+                </div>
+                <button id="more">more</button>
+                <div class="more-drop top-[100%] z-[1001] text-left">
+                    <a href="#">Become a seller</a>
+                    <a href="#">Notification settings</a>
+                    <a href="#">24*7 customer care</a>
+                    <a href="#">Advertise on flipkart</a>
+                </div>
+                <button id="cart"> Cart</button>
+            </div>
+        </div>
+        <hr class="max-md:!mx-0 max-md:my-4" style="margin: 0 150px;">
+        <div
+            class="categories max-md:!mx-0 max-md:!px-4 max-md:overflow-x-auto max-md:justify-start max-md:gap-6">
+            <div id="for_you" class="cat max-md:min-w-[50px]">
+                <img src="./images/for_you.png" alt="for_you">
+                <a href="#">For You</a>
+            </div>
+            <div id="Fashion" class="cat max-md:min-w-[50px]">
+                <img src="./images/fashion.png" alt="Fashion">
+                <a href="#">Fashion</a>
+            </div>
+            <div id="Mobiles" class="cat max-md:min-w-[50px]">
+                <img src="./images/mobile.jfif" alt="Mobiles">
+                <a href="#">Mobiles</a>
+            </div>
+            <div id="Beauty" class="cat max-md:min-w-[50px]">
+                <img src="./images/beauty.png" alt="Beauty">
+                <a href="#">Beauty</a>
+            </div>
+            <div id="Electronics" class="cat max-md:min-w-[50px]">
+                <img src="./images/electronics.jfif" alt="Electronics">
+                <a href="#">Electronics</a>
+            </div>
+            <div id="Home" class="cat max-md:min-w-[50px]">
+                <img src="./images/home.png" alt="Home">
+                <a href="#">Home</a>
+            </div>
+            <div id="Sports" class="cat max-md:min-w-[50px]">
+                <img src="./images/sports.png" alt="Sports">
+                <a href="#">Sports</a>
+            </div>
+            <div id="Books" class="cat max-md:min-w-[50px]">
+                <img src="./images/books.png" alt="Books">
+                <a href="#">Books</a>
+            </div>
+            <div id="Toys" class="cat max-md:min-w-[50px]">
+                <img src="./images/toys.png" alt="Toys">
+                <a href="#">Toys</a>
+            </div>
+            <div id="Grocery" class="cat max-md:min-w-[50px]">
+                <img src="./images/grocery.png" alt="Grocery">
+                <a href="#">Grocery</a>
+            </div>
+            <div id="Appliances" class="cat max-md:min-w-[50px]">
+                <img src="./images/appliance.png" alt="Appliances">
+                <a href="#">Appliances</a>
+            </div>
+            <div id="furniture" class="cat max-md:min-w-[50px]">
+                <img src="./images/furniture.png" alt="furniture">
+                <a href="#">Furniture</a>
+            </div>
+        </div>
+        <hr class="max-md:!mx-0 max-md:my-2" style="margin: 0 150px;">
+    </div>
+    <div id="multiCarousel" class="carousel slide max-md:!mx-4 max-md:mt-4" style="margin:20px 150px;">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="d-flex gap-3">
+                    <img src="./images/ad1.jfif" class="c_banner">
+                    <img src="./images/ad2.jfif" class="c_banner">
+                    <img src="./images/ad3.jfif" class="c_banner">
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="d-flex gap-3">
+                    <img src="./images/ad4.jfif" class="c_banner">
+                    <img src="./images/ad5.jfif" class="c_banner">
+                    <img src="./images/ad1.jfif" class="c_banner">
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev max-md:hidden" data-bs-target="#multiCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+
+        </button>
+        <button class="carousel-control-next max-md:hidden" data-bs-target="#multiCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+    <div class="ad max-md:!mx-4">
+        <a href="#"><img src="./images/ad.png" alt="Ad"></a>
+    </div>
+    <div class="banner max-md:!mx-4 max-md:!p-4">
+        <h2>Everybody's List</h2>
+        <div class="products max-md:overflow-x-auto max-md:justify-start">
+            <div id="earbuds" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/earbuds.jfif" alt="Earbuds"></a>
+                <p>Earbuds</p>
+            </div>
+            <div id="pen" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/pen.jfif" alt="Pen"></a>
+                <p>Pen</p>
+            </div>
+            <div id="Shoes" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/shoes.jfif" alt="Shoes"></a>
+                <p>Shoes</p>
+            </div>
+            <div id="watch" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/watch.jfif" alt="Watch"></a>
+                <p>Watch</p>
+            </div>
+        </div>
+    </div>
+    <br>
+    <div class="banner max-md:!mx-4 max-md:!p-4">
+        <h2>Best Gadgets</h2>
+        <div class="products max-md:overflow-x-auto max-md:justify-start">
+            <div id="earbuds" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/earbuds.jfif" alt="Earbuds"></a>
+                <p>Earbuds</p>
+            </div>
+            <div id="trimmer" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/trimmer.jfif" alt="Trimmer"></a>
+                <p>Trimmer</p>
+            </div>
+            <div id="Neckband" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/neckband.png" alt="Neckband"></a>
+                <p>Neckband</p>
+            </div>
+            <div id="earphones" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/earphone.jfif" alt="Earphones"></a>
+                <p>Earphones</p>
+            </div>
+        </div>
+    </div>
+    <div class="spotlight max-md:!mx-4 max-md:!p-4 max-md:mt-4">
+        <h2>In The Spotlight</h2>
+        <div class="cards max-md:!mx-0 max-md:grid max-md:grid-cols-2 max-md:gap-4">
+            <div class="card">
+                <a href="#"><img src="./images/ad1.jfif" alt="AD1" class="max-md:w-full max-md:h-auto"></a>
+                <div class="offer">From Rs.45990</div>
+            </div>
+            <div class="card">
+                <a href="#"><img src="./images/ad2.jfif" alt="AD2" class="max-md:w-full max-md:h-auto"></a>
+                <div class="offer">up to 50% off</div>
+            </div>
+            <div class="card">
+                <a href="#"><img src="./images/ad3.jfif" alt="AD3" class="max-md:w-full max-md:h-auto"></a>
+                <div class="offer">From Rs.799</div>
+            </div>
+            <div class="card">
+                <a href="#"><img src="./images/ad4.jfif" alt="AD4" class="max-md:w-full max-md:h-auto"></a>
+                <div class="offer">up to 62% off</div>
+            </div>
+            <div class="card">
+                <a href="#"><img src="./images/ad5.jfif" alt="AD5" class="max-md:w-full max-md:h-auto"></a>
+                <div class="offer">up to 60% off</div>
+            </div>
+        </div>
+        <br>
+    </div>
+    <div class="banner max-md:!mx-4 max-md:!p-4 max-md:mt-4">
+        <h2>People also viewd</h2>
+        <div class="products max-md:overflow-x-auto max-md:justify-start">
+            <div id="earbuds" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/earbuds.jfif" alt="Earbuds"></a>
+                <p>Earbuds</p>
+            </div>
+            <div id="pen" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/pen.jfif" alt="Pen"></a>
+                <p>Pen</p>
+            </div>
+            <div id="Shoes" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/shoes.jfif" alt="Shoes"></a>
+                <p>Shoes</p>
+            </div>
+            <div id="watch" class="max-md:min-w-[120px]">
+                <a href="#"><img src="./images/watch.jfif" alt="Watch"></a>
+                <p>Watch</p>
+            </div>
+        </div>
+    </div>
+    <div
+        class="people_category max-md:!mx-0 max-md:!px-4 max-md:overflow-x-auto max-md:justify-start max-md:gap-6 [&::-webkit-scrollbar]:hidden">
+        <div class="category max-md:min-w-[60px]">
+            <a href="#"><img src="./images/genz.jfif" alt="genZ"></a>
+            <p>GenZ</p>
+        </div>
+        <div class="category max-md:min-w-[60px]">
+            <a href="#"><img src="./images/flipkart.png" alt="Flipkart"></a>
+            <p>Flipkart...</p>
+        </div>
+        <div class="category max-md:min-w-[60px]">
+            <a href="#"><img src="./images/gift_card.png" alt="Gift cards"></a>
+            <p>Gift cards</p>
+        </div>
+        <div class="category max-md:min-w-[60px]">
+            <a href="#"><img src="./images/black.png" alt="Black"></a>
+            <p>Black</p>
+        </div>
+        <div class="category max-md:min-w-[60px]">
+            <a href="#"><img src="./images/supercoin.jfif" alt="Super coin"></a>
+            <p>Super c...</p>
+        </div>
+        <div class="category max-md:min-w-[60px]">
+            <a href="#"><img src="./images/nextgen.png" alt="Next-gen"></a>
+            <p>Next-Gen</p>
+        </div>
+    </div>
+    <div class="banner max-md:!mx-4 max-md:!p-4">
+        <h2>Home Decor & Furnishing</h2>
+        <div class="products max-md:overflow-x-auto max-md:justify-start">
+            <div id="earbuds" class="max-md:min-w-[120px]">
+                <img src="./images/earbuds.jfif" alt="Earbuds">
+                <p>Earbuds</p>
+            </div>
+            <div id="trimmer" class="max-md:min-w-[120px]">
+                <img src="./images/trimmer.jfif" alt="Trimmer">
+                <p>Trimmer</p>
+            </div>
+            <div id="Neckband" class="max-md:min-w-[120px]">
+                <img src="./images/neckband.png" alt="Neckband">
+                <p>Neckband</p>
+            </div>
+            <div id="earphones" class="max-md:min-w-[120px]">
+                <img src="./images/earphone.jfif" alt="Earphones">
+                <p>Earphones</p>
+            </div>
+        </div>
+    </div>
+    <div class="b_product max-md:!mx-4 max-md:grid-cols-2">
+        <div class="product-card">
+            <img src="./images/watch.jfif">
+            <h4>Victorinox Journey 1884 Automatic</h4>
+            <p class="price">₹1,18,600</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/shoes.jfif">
+            <h4>CAMPUS VIBGYOR Walking Shoes</h4>
+            <p class="price">₹616</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/mobile.jfif">
+            <h4>Moto G57 Power 5G</h4>
+            <p class="price">₹14,999</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/watch.jfif">
+            <h4>Victorinox I.N.O.X Automatic</h4>
+            <p class="price">₹98,800</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/watch.jfif">
+            <h4>Victorinox Journey 1884 Automatic</h4>
+            <p class="price">₹1,18,600</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/shoes.jfif">
+            <h4>CAMPUS VIBGYOR Walking Shoes</h4>
+            <p class="price">₹616</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/mobile.jfif">
+            <h4>Moto G57 Power 5G</h4>
+            <p class="price">₹14,999</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/watch.jfif">
+            <h4>Victorinox I.N.O.X Automatic</h4>
+            <p class="price">₹98,800</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/watch.jfif">
+            <h4>Victorinox Journey 1884 Automatic</h4>
+            <p class="price">₹1,18,600</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/shoes.jfif">
+            <h4>CAMPUS VIBGYOR Walking Shoes</h4>
+            <p class="price">₹616</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/mobile.jfif">
+            <h4>Moto G57 Power 5G</h4>
+            <p class="price">₹14,999</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/watch.jfif">
+            <h4>Victorinox I.N.O.X Automatic</h4>
+            <p class="price">₹98,800</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/watch.jfif">
+            <h4>Victorinox Journey 1884 Automatic</h4>
+            <p class="price">₹1,18,600</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/shoes.jfif">
+            <h4>CAMPUS VIBGYOR Walking Shoes</h4>
+            <p class="price">₹616</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/mobile.jfif">
+            <h4>Moto G57 Power 5G</h4>
+            <p class="price">₹14,999</p>
+        </div>
+        <div class="product-card">
+            <img src="./images/watch.jfif">
+            <h4>Victorinox I.N.O.X Automatic</h4>
+            <p class="price">₹98,800</p>
+        </div>
+    </div>
+    <div class="top_stories max-md:!px-4 pt-4">
+        <h2>Top Stories</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui suscipit, odit tempora repudiandae ipsum labore
+            quos obcaecati corrupti deserunt eveniet architecto ipsam blanditiis aperiam. Itaque reiciendis tempore,
+            tenetur quaerat at eligendi harum, numquam dicta minus pariatur, odit non? Alias, esse ipsum! Veniam nisi
+            hic architecto facere commodi delectus, minima totam quod dolorum ea animi magni nostrum omnis autem
+            aperiam, error optio atque itaque quas esse porro sequi illum tempore? Assumenda velit, ipsam voluptate
+            quisquam, dolore aut aspernatur non dolor, dicta esse nemo excepturi ducimus sequi optio rerum corporis?
+            Suscipit assumenda totam dicta magni eum nobis recusandae culpa harum delectus nesciunt officia asperiores
+            nam optio eaque quo, fugit hic? Dolor, iusto. Sapiente reprehenderit eveniet quasi illum? Quaerat
+            exercitationem dolor rem molestias saepe repudiandae laboriosam commodi, quas asperiores quibusdam maiores
+            esse reiciendis recusandae laborum, in inventore obcaecati eveniet cupiditate odit facilis voluptate aliquam
+            ducimus. Quaerat id suscipit maxime illum voluptate molestiae dicta sapiente tempore quasi veniam excepturi
+            perferendis tenetur voluptas nostrum, odio a hic ex incidunt aut commodi? Totam temporibus error eum dolorem
+            fugit, iusto atque debitis cupiditate! Nemo harum nisi tempora. Dolorem minus qui perspiciatis, ullam
+            ducimus laboriosam impedit tempora? Quam quos aliquam perferendis pariatur, facilis officiis, hic vel
+            nesciunt tenetur, ex eligendi dignissimos laborum illo porro voluptas consectetur qui nobis magnam atque.
+            Amet laborum inventore velit deleniti rem, quasi ut tenetur corporis praesentium non maxime nisi saepe,
+            officia possimus ducimus nesciunt sit culpa ab! Beatae aperiam, dicta facere nemo veritatis accusantium sed,
+            eligendi blanditiis eum deleniti asperiores laboriosam placeat cumque amet aliquid pariatur ipsa autem nulla
+            tempora! Exercitationem, modi quis? Debitis eaque dolor architecto quibusdam, atque ea mollitia distinctio
+            alias dicta amet! Quam minima ratione iusto quibusdam repudiandae libero animi, quas magni ipsa possimus
+            neque dignissimos quaerat id! Cum fugiat, est quis commodi qui vero ad nam voluptatem explicabo pariatur
+            accusamus nemo veniam incidunt? Eius provident, reiciendis, quia debitis voluptatibus adipisci quis suscipit
+            cumque doloremque nesciunt consequuntur quod consectetur. Incidunt expedita deleniti accusamus dolorum quis.
+            Culpa asperiores animi at facilis, voluptates inventore, reprehenderit quia minima suscipit maxime, quam
+            ipsam optio eaque quidem consequuntur officia doloremque ex alias facere enim? Nemo esse soluta placeat id?
+            Deserunt id, recusandae aspernatur aperiam velit expedita eligendi voluptatum eveniet omnis reiciendis
+            quaerat! Earum nulla dolorum quisquam culpa suscipit eum eos veniam iusto vitae, hic, ut amet possimus non
+            quaerat incidunt at libero officiis nostrum quo. Inventore quidem dolorem asperiores iure sit quia eius
+            reiciendis. Explicabo ullam eaque ad ducimus maiores et assumenda asperiores! Voluptas quasi optio eum atque
+            in illum voluptate aliquid modi eius minima veniam recusandae suscipit ex nobis eaque libero tempora
+            facilis, sed, voluptatibus culpa! Deserunt, numquam soluta. Error, fuga fugit eius quam ipsam expedita
+            sapiente sit vero vitae iusto maiores id pariatur, consectetur, rerum excepturi ratione saepe? Autem non
+            sequi, sapiente molestias earum voluptatum perferendis, rem consequatur, nihil odio illo alias. Voluptate
+            est omnis quaerat nulla optio asperiores quo culpa molestias repudiandae? Asperiores eaque perferendis, ipsa
+            odio soluta aut fuga debitis suscipit non ea est maxime velit incidunt nemo, assumenda similique
+            praesentium!</p>
+    </div>
+    <div class="footer">
+        <div class="footer-top max-md:flex-col max-md:!px-4 max-md:gap-6">
+            <div class="footer-col">
+                <h3>ABOUT</h3>
+                <p>Contact Us</p>
+                <p>About Us</p>
+                <p>Careers</p>
+                <p>Flipkart Stories</p>
+                <p>Press</p>
+                <p>corporate information</p>
+            </div>
+            <div class="footer-col">
+                <h3>Group companies</h3>
+                <p>Myntra</p>
+                <p>Cleartrip</p>
+                <p>Shopsy</p>
+            </div>
+            <div class="footer-col">
+                <h3>Help</h3>
+                <p>Payments</p>
+                <p>Cancellation and Retuirns</p>
+                <p>FAQ</p>
+            </div>
+            <div class="footer-col">
+                <h3>Consumer policy</h3>
+                <p>Cancellation and Returns</p>
+                <p>Terms of use</p>
+                <p>Security</p>
+                <p>Privacy</p>
+                <p>Sitemap</p>
+                <p>Grievance redressal </p>
+                <p>EPR compliance</p>
+                <p>FSSAI</p>
+            </div>
+            <hr class="vertical-hr max-md:hidden">
+            <div class="footer-add">
+                <h3>Mail Us:</h3>
+                <p>Flipkart Internet Private Limited,</p>
+                <p>Buildings Alyssa, Begonia &</p>
+                <p>Clove Embassy Tech Village,</p>
+                <p>Outer Ring Road, Devarabeesanahalli Village,</p>
+                <p>Bengaluru, 560103, Karnataka, India</p>
+            </div>
+            <div class="footer-add">
+                <h3>Registered office address</h3>
+                <p>Flipkart Internet Private Limited,</p>
+                <p>Buildings Alyssa, Begonia &</p>
+                <p>Clove Embassy Tech Village,</p>
+                <p>Outer Ring Road, Devarabeesanahalli Village,</p>
+                <p>Bengaluru, 560103, Karnataka, India</p>
+                <p>CIN: U511............</p>
+                <p>Telephone: **********</p>
+            </div>
+        </div>
+        <hr class="horizontal-hr">
+        <div class="footer-b max-md:flex-col max-md:gap-4 max-md:px-4 max-md:py-4">
+            <div class="footer-links max-md:flex max-md:flex-wrap max-md:gap-3 max-md:justify-center">
+                <a href="#">Become a seller</a>
+                <a href="#">Advertise</a>
+                <a href="#">Gift cards</a>
+                <a href="#">Help center</a>
+                <p>© 2007-2024 Flipkart.com</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
